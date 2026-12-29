@@ -12,3 +12,4 @@ d.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(i-1);if(e.key==='Ar
 d.addEventListener('touchstart',e=>{x=e.touches.length===1?e.touches[0].clientX:null},{passive:true});
 d.addEventListener('touchend',e=>{if(x===null)return;const m=e.changedTouches[0].clientX-x;if(Math.abs(m)>50)show(i+(m<0?1:-1));x=null},{passive:true});
 })();
+for(const type of ['contextmenu','dragstart'])document.addEventListener(type,e=>{if(e.target.closest('img,a.ph,dialog'))e.preventDefault()});
