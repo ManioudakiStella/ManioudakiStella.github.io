@@ -1,9 +1,9 @@
 :root{color-scheme:dark;--bg:#000;--ink:#eceeed;--soft:#a9b6bc;--line:#222a2e}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:300 1.0625rem/1.7 Commissioner,system-ui,sans-serif;overflow-wrap:anywhere}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.7 "Noto Serif",serif;overflow-wrap:anywhere}
 a{color:inherit;text-underline-offset:.25em}
 :focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-h1,h2,.name{font-family:"GFS Didot",Didot,serif;font-weight:400;line-height:1.2}
+h1,h2,.name{font-family:"Noto Serif",serif;font-weight:500;line-height:1.2}
 h1{font-size:clamp(2rem,7vw,3.2rem);margin:0 0 1.5rem}
 h2{font-size:1.4rem;margin:.8rem 0 .3rem}
 header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 1rem;padding:.6rem 4vw;background:var(--bg)}
@@ -57,3 +57,4 @@ footer{border-top:1px solid var(--line);align-items:center;color:var(--soft);fon
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .home .art img{-webkit-mask-image:radial-gradient(closest-side,#000 75%,transparent);mask-image:radial-gradient(closest-side,#000 75%,transparent)}
 img,a.ph{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}
+nav a,.lang,.btn{font-weight:500}@media(max-width:420px){nav a{font-size:.9rem}}
